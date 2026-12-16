@@ -21,6 +21,8 @@ return {
 				lua = { "stylua" },
 				python = { "isort", "black" },
 				cpp = { "clang-format" },
+				md = { "prettier" },
+				java = { "clang-format" },
 			},
 			format_on_save = {
 				lsp_fallback = true,

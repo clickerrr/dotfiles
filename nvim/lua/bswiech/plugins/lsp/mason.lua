@@ -25,6 +25,9 @@ return {
 		})
 
 		mason_lspconfig.setup({
+			automatic_enable = {
+				exclude = { "jdtls" },
+			},
 			-- list of servers for mason to install
 			ensure_installed = {
 				"html",
@@ -38,6 +41,7 @@ return {
 				"pyright",
 				"ts_ls",
 				"clangd",
+				"jdtls",
 			},
 			automatic_installation = true,
 		})

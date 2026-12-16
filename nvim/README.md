@@ -8,7 +8,7 @@ unbind C-b
 bind-key C-a send-prefix
 
 unbind %
-bind | split-window -h 
+bind | split-window -h
 
 unbind '"'
 bind - split-window -v
@@ -33,22 +33,25 @@ bind-key -T copy-mode-vi 'y' send -X copy-selection # copy text with "y"
 unbind -T copy-mode-vi MouseDragEnd1Pane # don't exit copy mode when dragging with mouse
 
 # remove delay for exiting insert mode with ESC in Neovim
+
 set -sg escape-time 10
 
 # tpm plugin
+
 set -g @plugin 'tmux-plugins/tpm'
 
 # list of tmux plugins
+
 set -g @plugin 'christoomey/vim-tmux-navigator'
 set -g @plugin 'tmux-plugins/tmux-resurrect' # persist tmux sessions after computer restart
 set -g @plugin 'tmux-plugins/tmux-continuum' # automatically saves sessions for you every 15 minutes
 set -g @plugin 'fabioluciano/tmux-tokyo-night'
 
-
 set -g @resurrect-capture-pane-contents 'on'
 set -g @continuum-restore 'on'
 
 # Initialize TMUX plugin manager (keep this line at the very bottom of tmux.conf)
+
 run '~/.tmux/plugins/tpm/tpm'
 set -g base-index 1
 setw -g pane-base-index 1

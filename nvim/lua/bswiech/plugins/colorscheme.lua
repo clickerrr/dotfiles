@@ -1,21 +1,12 @@
 return {
-	"catppuccin/nvim",
-	name = "catppuccin",
+	"navarasu/onedark.nvim",
+	name = "onedark",
 	lazy = false,
 	priority = 1000,
 	config = function()
-		require("catppuccin").setup({
-			flavour = "macchiato", -- latte, frappe, macchiato, mocha
-			transparent_background = false,
-			auto_integrations = true,
-			integrations = {
-				cmp = true,
-				nvimtree = true,
-				treesitter = true,
-				lsp_saga = true,
-				native_lsp = { enabled = true },
-			},
-		})
-		vim.cmd.colorscheme("catppuccin")
+		require("onedark").setup({ style = "darker" })
+		require("onedark").load()
+
+		vim.cmd.colorscheme("onedark")
 	end,
 }
